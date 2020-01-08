@@ -12,4 +12,4 @@ implements the persistence layer. JPA implementation of the repository.
 REST endpoints to call CRUD services.
 
 * **Service**
-implements a service layer. Delegates CRUD operations to the persistence layer. May used to contain application logic.
+implements a service layer. Delegates CRUD operations to the persistence layer. May be used to contain application logic.
