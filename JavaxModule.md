@@ -1,5 +1,5 @@
 # About the module
-The Javax module generates the backend using J2EE.
+The Javax module generates the backend code using J2EE. It currently does not use JavaBeans and doesn't deal with transactions, but uses `javax.ws` and `javax.inject`.
 
 # Templates
 * **Façade**
