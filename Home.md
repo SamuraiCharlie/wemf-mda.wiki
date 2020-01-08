@@ -9,6 +9,13 @@ This project is motivated by my experience using [AndroMDA](http://andromda.sour
 WEMF-MDA is not based on UML, it is based on the [Eclipse Modeling Framework](https://www.eclipse.org/modeling/emf/).
 WEMF-MDA defines a language called WEMF. This language is used to describe the model for a given project in text format. A compiler then transforms the text into an EMF model in memory. And this EMF model is passed to [Thymeleaf](https://www.thymeleaf.org/) templates to generate code.
 
+Thymeleaf templates are grouped into directories that are called modules. There are currently five modules:
+* [Angular](AngularModule)
+* [Java](JavaModule)
+* [Javax](JavaxModule)
+* [React](ReactModule)
+* [Spring](SpringModule) 
+
 # How to use it
 * Model your system using [WEMF](WEMFSyntax)
 * [Run](GeneratingCode) the code generation tool
