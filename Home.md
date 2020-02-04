@@ -16,7 +16,16 @@ Thymeleaf templates are grouped into directories that are called modules. There 
 * [React](ReactModule)
 * [Spring](SpringModule) 
 
+# Thymeleaf
+Thymeleaf is a templating engine just like [JSP](https://docs.oracle.com/javaee/5/tutorial/doc/bnagx.html), except that it does not need a container to run. And because it is a part of Spring, you may find extensive documentation on its [website](https://www.thymeleaf.org/).
+
+Thymeleaf templates are used to generate code. The most basic use of a template is to "run it" against every class of the model. For example, suppose you have a model file _myecommerce.wemf_ that declares a class named _Product_. When you run that class against the _Entity.emft_ template, it will generate a _Product.java_ file. And if you run this file against the _Reposity.emft_ template, it will produce the _ProductRepository.java_ file, and so on.
+
+
 # How to use it
 * Model your system using [WEMF](WEMFSyntax)
 * [Run](GeneratingCode) the code generation tool
+
+# How to customize it
+* Edit the existing [templates](ThymelefTemplates) or create new ones
 
