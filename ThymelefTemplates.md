@@ -20,3 +20,11 @@ Suppose this template is run against the _Product EClassifier_. These properties
 * the generated file name will be _Product.java_.
 * the file will be saved at `src/main/java/%CLASS_PACKAGE%/domain`.
 * this template will only be executed against classes marked with the `@Entity` annotation.
+
+## Custom tags
+WEMF-MDA extends Thymeleaf by declaring its own [dialect](https://www.thymeleaf.org/doc/tutorials/3.0/usingthymeleaf.html#extensibility). It uses the prefix **emft** and helps to perform many recurrent tasks when generating code.
+
+For example, `[# emft:javaType="${attr}"/]` will invoke the class **JavaTypeTagProcessor** so that it can translate a EMFType into a proper Java type.
+
+The **EMFTDialect** and the custom tags are found at the `com.gearsofcode.emft.thymeleaf` package.
+
